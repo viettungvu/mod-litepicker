@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "outDir": "./dist/types",
+    "module": "commonjs",
+    "target": "es5",
+    "declaration": true,
+    "plugins": [
+      {
+        "name": "typescript-plugin-css-modules"
+      }
+    ]
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/node_modules/*",
+    "src/methods.ts",
+    "tests"
+  ]
+}
